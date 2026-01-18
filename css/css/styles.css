@@ -1,0 +1,70 @@
+:root {
+  /* Paleta fintech */
+  --primary: #0d6efd;   /* Azul intenso, confianza */
+  --secondary: #6c757d; /* Gris elegante */
+  --success: #198754;   /* Verde positivo */
+  --danger: #dc3545;    /* Rojo para alertas */
+  --bg: #f8f9fa;        /* Fondo claro */
+  --text: #212529;      /* Texto oscuro */
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: var(--primary) !important;
+}
+
+/* Tarjetas */
+.card {
+  border-radius: 0.75rem;
+}
+.card-title {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/* Saldo */
+#balanceText {
+  font-weight: 700;
+  color: var(--success);
+}
+
+/* Botones */
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+.btn-primary:hover {
+  background-color: #0b5ed7;
+  border-color: #0a58ca;
+}
+
+.btn-success {
+  background-color: var(--success);
+  border-color: var(--success);
+}
+.btn-success:hover {
+  background-color: #157347;
+  border-color: #146c43;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #e9ecef;
+}
+
+/* Tablas */
+.table-striped > tbody > tr:nth-of-type(odd) {
+  --bs-table-accent-bg: #eef3fb;
+}
+
+/* Responsividad */
+@media (max-width: 576px) {
+  main.card {
+    margin: 0 1rem;
+  }
+}
